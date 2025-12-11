@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT в Медицині: HealthTech Revolution - Головна Сторінка</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* ОСНОВНІ СТИЛІ */
+        :root {
+            --primary-color: #007bff;
+            --accent-color: #28a745;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: rgb(34, 200, 237);
+            scroll-behavior: smooth;
+        }
+
+        /* Анімований градієнтний текст */
+        .rainbow-text {
+            background: linear-gradient(
+                90deg,
+                #ff0000,
+                #ff7a00,
+                #ffee00,
+                #00ff85,
+                #00c8ff,
+                #7a00ff,
+                #ff00e1
+            );
+            background-size: 400%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: rainbowFlow 6s linear infinite;
+        }
+
+        @keyframes rainbowFlow {
+            0% { background-position: 0% }
+            100% { background-position: 400% }
+        }
+
+        /* КОМПОНЕНТИ */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+
+        header {
+            background-color: rgb(36, 161, 250);
+            padding: 15px 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8em;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .cta-button {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            background: url('1234.jpg') no-repeat center center;
+            background-size: cover;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 40, 80, 0.7); 
+            z-index: 1;
+        }
+
+        .hero h1, .hero p, .hero a {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease-out 0.5s;
+        }
+
+        /* КАРТКИ НАПРЯМКІВ */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding-top: 50px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.4s, box-shadow 0.4s;
+            text-align: center;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .card h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+
+        .card .icon {
+            font-size: 3em;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        /* СТАТИСТИКА */
+        .statistics {
+            background-color: rgb(84, 216, 246);
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        .stats-grid {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px 0;
+        }
+
+        .stat-item h2 {
+            font-size: 3em;
+            color: var(--accent-color);
+        }
+
+        /* ГЛИБОКЕ ЗАНУРЕННЯ */
+        .deep-dive {
+            padding: 60px 0;
+        }
+
+        .deep-dive h2 {
+            text-align: center;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+        }
+
+        .topic {
+            display: flex;
+            margin-bottom: 60px;
+            align-items: center;
+            background-color: var(--light-bg);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .topic:nth-child(odd) {
+            flex-direction: row-reverse;
+        }
+
+        .topic-content {
+            flex: 1;
+            padding: 0 30px;
+        }
+
+        .topic-content h3 {
+            color: var(--accent-color);
+            margin-bottom: 15px;
+            font-size: 1.6em;
+        }
+
+        .topic-image {
+            flex-shrink: 0;
+            width: 40%;
+            height: 300px;
+            background-color: #e9ecef;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-style: italic;
+            color: #6c757d;
+            overflow: hidden;
+        }
+
+        .topic-image img { 
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9em;
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* АТОМНА СЕКЦІЯ */
+        .atom-section {
+            background-color:  rgb(84, 216, 246); 
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .atom-container {
+            width: 150px;
+            height: 150px;
+            margin: 40px auto;
+            position: relative;
+            transform-style: preserve-3d;
+            perspective: 600px; 
+        }
+
+        .atom-core {
+            width: 30px;
+            height: 30px;
+            background-color: #cc0000; 
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 0 10px #cc0000;
+            z-index: 2;
+        }
+
+        .atom-orbit {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 123, 255, 0.4); 
+            position: absolute;
+            top: 0;
+            left: 0;
+            transform-style: preserve-3d; 
+        }
+
+        .atom-orbit::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%; 
+            width: 6px; 
+            height: 6px;
+            margin-left: -3px; 
+            margin-top: -3px;
+            background-color: var(--accent-color); 
+            border-radius: 50%;
+            box-shadow: 0 0 5px var(--accent-color);
+            z-index: 3;
+            animation-name: electron-orbit;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+
+        .atom-orbit:nth-child(2) {
+            transform: rotateX(65deg) rotateY(0deg) rotateZ(0deg); 
+            animation: orbit-rotate 18s linear infinite;
+        }
+        .atom-orbit:nth-child(2)::before { animation-duration: 9s; animation-direction: normal; }
+
+        .atom-orbit:nth-child(3) {
+            transform: rotateX(65deg) rotateY(90deg) rotateZ(0deg); 
+            animation: orbit-rotate 12s linear infinite reverse;
+        }
+        .atom-orbit:nth-child(3)::before { animation-duration: 7s; animation-direction: reverse; }
+
+        .atom-orbit:nth-child(4) {
+            transform: rotateX(10deg) rotateY(0deg) rotateZ(0deg); 
+            animation: orbit-rotate 15s linear infinite;
+        }
+        .atom-orbit:nth-child(4)::before { animation-duration: 10s; animation-direction: normal; }
+
+        @keyframes orbit-rotate {
+            from { transform: rotateX(65deg) rotateY(0deg) rotateZ(0deg); }
+            to { transform: rotateX(65deg) rotateY(360deg) rotateZ(0deg); }
+        }
+
+        @keyframes electron-orbit {
+            0% { transform: rotateZ(0deg) translateX(75px); }
+            100% { transform: rotateZ(360deg) translateX(75px); }
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="#hero" class="logo">HealthTech Hub</a>
+        <nav class="nav-links">
+            <a href="emr.html">ЕМЗ</a>
+            <a href="telemedicine.html">Телемедицина</a>
+            <a href="ai-genomics.html">ШІ & Геноміка</a>
+            <a href="#deep-dive">Прорив</a>
+        </nav>
+        <a href="poculana.html" class="cta-button">Джерела</a>
+    </div>
+</header>
+
+<section class="hero" id="hero">
+    <div class="container">
+        <h1 class="rainbow-text">Майбутнє Здоров'я: Інформаційні Технології на Службі Життя</h1>
+        <p>Трансформуємо медичну допомогу завдяки штучному інтелекту, телемедицині та захисту даних.</p>
+        <a href="#directions" class="cta-button">Дізнатись більше</a>
+    </div>
+</section>
+
+<section class="container" id="directions">
+    <h2>🔬 Ключові Напрямки Революції</h2>
+    <div class="card-grid">
+        <div class="card" id="emz">
+            <div class="icon">💾</div>
+            <h3>Електронні Медичні Записи (ЕМЗ)</h3>
+            <p>Швидкий доступ до повної історії хвороби, використання стандартів **HL7** та підтримка прийняття рішень (**CDSS**).</p>
+            <a href="emr.html" class="cta-button" style="margin-top: 15px; padding: 8px 15px;">Детальніше про ЕМЗ</a>
+        </div>
+        <div class="card" id="telemedicine-card">
+            <div class="icon">📞</div>
+            <h3>Телемедицина та IoMT</h3>
+            <p>Надання допомоги на відстані, синхронні консультації та **віддалений моніторинг пацієнтів** (**RPM**).</p>
+            <a href="telemedicine.html" class="cta-button" style="margin-top: 15px; padding: 8px 15px;">Детальніше про Телемед.</a>
+        </div>
+        <div class="card" id="ai-card">
+            <div class="icon">🧠</div>
+            <h3>Штучний Інтелект & Геноміка</h3>
+            <p>**Deep Learning** для діагностики, прогнозна аналітика ризиків та **персоналізація лікування**.</p>
+            <a href="ai-genomics.html" class="cta-button" style="margin-top: 15px; padding: 8px 15px;">Детальніше про ШІ</a>
+        </div>
+    </div>
+</section>
+
+<section class="statistics">
+    <div class="container">
+        <h2>📊 Цифрова Перевага</h2>
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h2 class="counter" data-target="95">+95%</h2>
+                <p>Точність Діагностики із ШІ</p>
+                <a href="https://youtu.be/XrDafKqC6gk?si=56b0X5VNLoka-AeN" target="_blank">Ось відео, яке це демонструє</a>
+            </div>
+            <div class="stat-item">
+                <h2 class="counter" data-target="30">-30%</h2>
+                <p>Скорочення Адміністративних Витрат</p>
+            </div>
+            <div class="stat-item">
+                <h2 class="counter" data-target="100">100%</h2>
+                <p>Захист Чутливих Даних (PHI)</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="atom-section" id="atom-interactive">
+    <div class="container">
+        <h2>⚛️ Персоналізована Медицина: На Рівні Клітини</h2>
+        <p style="margin-bottom: 20px; font-size: 1.1em; color: #555;">Наша місія — розуміти біологію на атомному рівні для створення **таргетної терапії**.</p>
+        <div class="atom-container">
+            <div class="atom-core"></div>
+            <div class="atom-orbit"></div>
+            <div class="atom-orbit"></div>
+            <div class="atom-orbit"></div>
+        </div>
+        <a href="ai-genomics.html" class="cta-button" style="margin-top: 10px; display: inline-block;">Дізнатись про Геноміку</a>
+    </div>
+</section>
+
+<section class="deep-dive" id="deep-dive">
+    <div class="container">
+        <h2>✨ Інформаційний Прорив: Експертні Напрямки</h2>
+        <div class="topic">
+            <div class="topic-content">
+                <h3>1. Онкогеноміка та Drug Discovery</h3>
+                <p>ШІ-моделі симулюють взаємодію тисяч хімічних сполук з білками, значно прискорюючи **пошук ліків**. В **Онкогеноміці** аналіз геному пухлини (визначення **SNP**) дозволяє підібрати індивідуальну таргетну терапію. </p>
+            </div>
+            <div class="topic-image">
+                <img src="123.jpg">
+            </div>
+        </div>
+        <div class="topic">
+            <div class="topic-content">
+                <h3>2. Healthchain та Хмарна Інфраструктура</h3>
+                <p>Використання **Блокчейну** (**Healthchain**) забезпечує **незмінний** запис історії доступу та згоди пацієнта, підвищуючи прозорість клінічних випробувань. **Хмарні рішення** забезпечують необхідну **масштабованість** для зберігання петабайтів медичних зображень (КТ/МРТ).</p>
+            </div>
+            <div class="topic-image">
+                <img src="1.png">
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2025 HealthTech Hub. Усі права захищені.</p>
+        <p>Роботу виконав Гречанюк Артем костянтинович з групи 3КН-25Б</p>
+    </div>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const counters = document.querySelectorAll('.counter');
+        
+        const startCounter = (counter) => {
+            const target = parseInt(counter.getAttribute('data-target'));
+            let count = 0;
+            const sign = counter.textContent.includes('-') ? '-' : '+';
+            
+            const updateCount = () => {
+                if (count < target) {
+                    count++;
+                    counter.textContent = sign + count + (counter.textContent.includes('%') ? '%' : '');
+                    setTimeout(updateCount, 20);
+                } else if (count === target) {
+                    counter.textContent = sign + target + (counter.textContent.includes('%') ? '%' : '');
+                }
+            };
+            updateCount();
+        };
+
+        const options = { root: null, rootMargin: '0px', threshold: 0.5 };
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    startCounter(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, options);
+
+        counters.forEach(counter => { observer.observe(counter); });
+    });
+</script>
+
+</body>
+</html>

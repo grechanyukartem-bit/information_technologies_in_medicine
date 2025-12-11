@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЕМЗ: Хребет Цифрової Медицини</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #007bff;
+            --accent-color: #28a745;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: rgb(34, 200, 237);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+
+        header {
+            background-color: rgb(36, 161, 250);
+            padding: 15px 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8em;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .nav-links a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .cta-button {
+            background-color: var(--accent-color);
+            color: rgb(181, 191, 198);
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+        }
+
+        .content-section {
+            padding: 50px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .content-section h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .feature-list {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .feature-item {
+            width: 30%;
+            background: var(--light-bg);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+        }
+
+        .feature-item:hover {
+            transform: scale(1.03);
+        }
+
+        /* ---- ОСНОВНИЙ СТИЛЬ КАРТИНКИ ---- */
+        .image-wrapper {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .image-wrapper img {
+            width: 60%;           /* середній розмір */
+            max-width: 600px;     /* щоб не була велика */
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9em;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <div class="logo">
+            <a href="index.html" style="color: inherit; text-decoration: none;">HealthTech Hub</a>
+        </div>
+
+        <nav class="nav-links">
+            <a href="emr.html" style="color: var(--primary-color);">ЕМЗ</a>
+            <a href="telemedicine.html">Телемедицина</a>
+            <a href="ai-genomics.html">ШІ & Геноміка</a>
+            <a href="index.html#deep-dive">Прорив</a>
+        </nav>
+
+        <a href="poculana.html" class="cta-button">Джерела</a>
+    </div>
+</header>
+
+<section class="container content-section">
+    <h1 style="text-align: center; color: var(--primary-color);">🏥 Електронні Медичні Записи (ЕМЗ)</h1>
+    <p style="font-size: 1.1em; margin-bottom: 40px; text-align: center;">
+        ЕМЗ – це інтелектуальна система, що забезпечує безпеку та ефективність клінічних процесів. 
+        Вони є наріжним каменем сучасної, пацієнто-орієнтованої медицини.
+    </p>
+
+    <div class="feature-list">
+        <div class="feature-item">
+            <h3>CDSS: Підтримка Рішень</h3>
+            <p>Системи ЕМЗ попереджають лікарів про конфлікти ліків (drug-to-drug interactions) та необхідність проведення профілактичних тестів.</p>
+        </div>
+
+        <div class="feature-item">
+            <h3>Стандарти DICOM та HL7</h3>
+            <p>Використання міжнародних стандартів забезпечує безперешкодний обмін клінічними даними та медичними зображеннями.</p>
+        </div>
+
+        <div class="feature-item">
+            <h3>Портал Пацієнта</h3>
+            <p>Надає пацієнтам прямий доступ до результатів аналізів та можливість запису на прийом.</p>
+        </div>
+    </div>
+</section>
+
+<section class="container content-section" style="background-color: #f0f4f7;">
+    <h2>📸 Приклад: Інтеграція ЕМЗ та Діагностики</h2>
+
+    <div class="image-container">
+        <div class="image-wrapper">
+            <img 
+                src="8.jpg"
+                alt="Приклад інтеграції електронної медичної звітності та системи підтримки клінічних рішень (CDSS)"
+                loading="lazy"
+            >
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2025 HealthTech Hub. | Ефективність та Безпека.</p>
+        <p>Роботу виконав Гречанюк Артем костянтинович з групи 3КН-25Б</p>
+    </div>
+</footer>
+
+</body>
+</html>

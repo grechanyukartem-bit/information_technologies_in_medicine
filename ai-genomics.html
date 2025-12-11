@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Штучний Інтелект та Геноміка: Персоналізована Медицина</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #007bff;
+            --accent-color: #28a745;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Montserrat', sans-serif; color: var(--text-color); line-height: 1.6; background-color: rgb(34, 200, 237); }
+        .container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 40px 0; }
+        header { background-color: rgb(36, 161, 250); padding: 15px 0; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); position: sticky; top: 0; z-index: 1000; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.8em; font-weight: 700; color: var(--primary-color); }
+        .nav-links a { color: var(--text-color); text-decoration: none; margin-left: 25px; font-weight: 600; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary-color); }
+        .cta-button { background-color: var(--accent-color); color: white; padding: 10px 20px; border: none; border-radius: 5px; text-decoration: none; font-weight: 600; transition: background-color 0.3s, transform 0.3s; }
+        .cta-button:hover { background-color: #218838; transform: translateY(-2px); }
+        .content-section { padding: 50px 0; border-bottom: 1px solid #eee; }
+        .content-section h2 { color: var(--primary-color); margin-bottom: 20px; text-align: center; }
+        .topic-area { display: flex; justify-content: space-between; margin-top: 30px; align-items: center; }
+        .area-text { width: 45%; }
+        .area-media { width: 45%; }
+        .area-media img { 
+            width: 100%; 
+            border-radius: 8px; 
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+            transition: opacity 0.5s;
+        }
+        .topic-area:nth-child(even) { flex-direction: row-reverse; }
+        .topic-area:hover .area-media img { opacity: 0.8; }
+        footer { background-color: #333; color: white; text-align: center; padding: 20px 0; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo"><a href="index.html" style="color: inherit; text-decoration: none;">HealthTech Hub</a></div>
+            <nav class="nav-links">
+                <a href="emr.html">ЕМЗ</a>
+                <a href="telemedicine.html">Телемедицина</a>
+                <a href="ai-genomics.html" style="color: var(--primary-color);">ШІ & Геноміка</a>
+                <a href="index.html#deep-dive">Прорив</a>
+            </nav>
+            <a href="poculana.html" class="cta-button">Джерела</a>
+        </div>
+    </header>
+
+    <section class="container content-section">
+        <h1 style="text-align: center; color: var(--primary-color);">🧠 Штучний Інтелект та Геноміка</h1>
+        <p style="font-size: 1.1em; margin-bottom: 40px; text-align: center;">ШІ прискорює діагностику та відкриття нових ліків, а біоінформатика забезпечує <b>персоналізований підхід</b> до кожного пацієнта.</p>
+
+        <div class="topic-area">
+            <div class="area-text">
+                <h2>Deep Learning у Діагностиці (Радіоміка)</h2>
+                <p>Алгоритми <b>глибокого навчання</b> виявляють ознаки патологій на зображеннях (МРТ, КТ) з точністю понад 95%. <b>Радіоміка</b> використовує ШІ, щоб витягувати невидимі характеристики пухлини та <b>прогнозувати її агресивність</b>.</p>
+                <p style="margin-top: 15px;"><b>Прогнозна Аналітика:</b> ШІ аналізує великі дані для прогнозування ризику розвитку хронічних захворювань за роки до їхньої появи.</p>
+            </div>
+            <div class="area-media">
+                <!-- ТУТ МОЖЕШ ВСТАВИТИ КАРТИНКУ -->
+                <img src="4.webp" alt="Ілюстрація Радіоміки">
+            </div>
+        </div>
+    </section>
+
+    <section class="container content-section" style="background-color: #f0f4f7;">
+        <h2 style="color: var(--accent-color);">🧬 Фармацевтика та Персоналізована Медицина</h2>
+
+        <div class="topic-area">
+
+            <div class="area-media">
+                <!-- 🔥 ВІДЕО ЗАМІНЕНО НА КАРТИНКУ -->
+                <img src="93.jpg" alt="Drug Discovery Simulation">
+                <p style="text-align: center; margin-top: 10px; font-style: italic;">
+                    (Placeholder: Картинка про симуляцію Drug Discovery)
+                </p>
+                <a href="https://youtu.be/JO6I6drNoHc?si=4yfAB1qscFZj-nU5" target="_blank">
+    Ось відео, яке це демонструє
+</a>
+            </div>
+
+            <div class="area-text">
+                <h3>Drug Discovery та Онкогеноміка</h3>
+                <p>ШІ симулює взаємодію нових молекул з цільовими білками, значно <b>прискорюючи пошук ліків</b>.  
+                В <b>Онкогеноміці</b> аналіз генетичних мутацій дозволяє підібрати <b>таргетну (цільову) терапію</b>, мінімізуючи побічні ефекти.</p>
+
+                <a href="#" class="cta-button" style="margin-top: 20px; display: inline-block;">Наші Геномні Дослідження</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 HealthTech Hub | Точність та Персоналізація.</p>
+            <p>Роботу виконав Гречанюк Артем костянтинович з групи 3КН-25Б</p>
+        </div>
+    </footer>
+
+</body>
+</html>
